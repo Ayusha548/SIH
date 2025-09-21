@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Permissions</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#0d1a16] text-white font-sans">
+
+  <!-- Navbar -->
+  <div class="flex justify-between items-center px-6 py-3 border-b border-gray-700 bg-[#0d1a16]">
+    <div class="flex items-center gap-2 font-bold text-lg">
+      <span class="text-green-400">✚</span> HealthChain
+    </div>
+    <div class="flex items-center gap-6 text-sm">
+      <a href="dashboard.html" class="hover:text-green-400">Dashboard</a>
+      <a href="medical.html" class="hover:text-green-400">Records</a>
+      <a href="permissions.html" class="text-green-400 font-semibold">Permissions</a>
+      <a href="settings.html" class="hover:text-green-400">Settings</a>
+    </div>
+  </div>
+
+  <!-- Content -->
+  <div class="max-w-3xl mx-auto mt-10 p-6 bg-gray-800 rounded-lg shadow-lg">
+    <h1 class="text-2xl font-bold mb-4">Manage Permissions</h1>
+    <p class="text-gray-400 mb-6">Control who can view or edit your health records.</p>
+
+    <div class="space-y-4">
+      <div class="flex items-center justify-between bg-gray-700 p-4 rounded">
+        <span>Doctor Access</span>
+        <button class="bg-green-600 hover:bg-green-700 px-3 py-1 rounded">Grant</button>
+      </div>
+      <div class="flex items-center justify-between bg-gray-700 p-4 rounded">
+        <span>Family Access</span>
+        <button class="bg-green-600 hover:bg-green-700 px-3 py-1 rounded">Grant</button>
+      </div>
+      <div class="flex items-center justify-between bg-gray-700 p-4 rounded">
+        <span>Insurance Provider</span>
+        <button class="bg-green-600 hover:bg-green-700 px-3 py-1 rounded">Grant</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medications</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#0d1a16] text-white font-sans">
+
+  <!-- Navbar + Sidebar same -->
+  <div class="flex justify-between items-center px-6 py-3 border-b border-gray-700 bg-[#0d1a16]">
+    <div class="flex items-center gap-2 font-bold text-lg">
+      <span class="text-green-400">✚</span> HealthChain
+    </div>
+    <div class="flex items-center gap-6 text-sm">
+      <a href="dashboard.html" class="hover:text-green-400">Dashboard</a>
+      <a href="medical.html" class="hover:text-green-400">Records</a>
+      <a href="#" class="hover:text-green-400">Permissions</a>
+      <a href="#" class="hover:text-green-400">Settings</a>
+    </div>
+  </div>
+
+  <div class="flex">
+    <div class="w-60 min-h-screen border-r border-gray-700 p-4 bg-[#0d1a16]">
+      <nav class="flex flex-col gap-3">
+        <a href="dashboard.html" class="px-3 py-2 rounded-md hover:bg-green-900">📊 Overview</a>
+        <a href="medical.html" class="px-3 py-2 rounded-md hover:bg-green-900">📁 Medical History</a>
+        <a href="allergies.html" class="px-3 py-2 rounded-md hover:bg-green-900">⚕️ Allergies</a>
+        <a href="medications.html" class="px-3 py-2 rounded-md bg-green-900">💊 Medications</a>
+      </nav>
+    </div>
+
+    <!-- Main Content -->
+    <div class="flex-1 p-6">
+      <h1 class="text-2xl font-bold mb-2">Medications</h1>
+      <p class="text-gray-400 mb-6">Manage prescribed medications and treatments.</p>
+    </div>
+  </div>
+
+</body>
+</html>
