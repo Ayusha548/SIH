@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patients</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<style>:root { --primary-color: #38e07b; }</style>
+</head>
+<body class="bg-[#111714] text-white flex min-h-screen">
+<!-- Sidebar same as dashboard.html -->
+<aside class="w-64 bg-[#1c2620] p-6 flex flex-col">
+  <h2 class="text-2xl font-bold mb-8">HealthChain</h2>
+  <nav class="flex flex-col gap-3">
+    <a href="dashboard.html" class="py-2 px-3 rounded hover:bg-[#29382f]">Dashboard</a>
+    <a href="patients.html" class="py-2 px-3 rounded bg-[var(--primary-color)] bg-opacity-20">Patients</a>
+    <a href="records.html" class="py-2 px-3 rounded hover:bg-[#29382f]">Records</a>
+    <a href="emergency.html" class="py-2 px-3 rounded hover:bg-[#29382f]">Emergency Cases</a>
+    <a href="settings.html" class="py-2 px-3 rounded hover:bg-[#29382f]">Settings</a>
+  </nav>
+</aside>
+<main class="flex-1 p-8">
+  <h1 class="text-3xl font-bold mb-6">Patients List</h1>
+  <div class="space-y-4">
+    <div class="flex justify-between items-center bg-[#29382f] p-4 rounded">
+      <div>
+        <p class="font-bold">Sophia Clark</p>
+        <p class="text-gray-400">ID: 123456789</p>
+      </div>
+      <a href="records.html" class="bg-[var(--primary-color)] px-3 py-1 rounded text-black font-bold">View Record</a>
+    </div>
+    <div class="flex justify-between items-center bg-[#29382f] p-4 rounded">
+      <div>
+        <p class="font-bold">Ethan Miller</p>
+        <p class="text-gray-400">ID: 987654321</p>
+      </div>
+      <a href="records.html" class="bg-[var(--primary-color)] px-3 py-1 rounded text-black font-bold">View Record</a>
+    </div>
+  </div>
+</main>
+</body>
+</html>
